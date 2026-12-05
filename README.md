@@ -25,13 +25,13 @@
 
 <!-- Quick Action Buttons -->
 <p>
-  <a href="https://t.me/mgb_not_free_coder">
+  <a href="https://">
     <img src="https://img.shields.io/badge/✦_ᴄᴏᴍᴍᴜɴɪᴛʏ_ɢʀᴏᴜᴘ-111827?style=for-the-badge&logo=telegram&logoColor=38BDF8" alt="Community"/>
   </a>
   <a href="https://t.me/MGB_SUPPROT_GROUP">
     <img src="https://img.shields.io/badge/✦_ꜱᴜᴘᴘᴏʀᴛ_ᴄʜᴀɴɴᴇʟ-111827?style=for-the-badge&logo=telegram&logoColor=EC4899" alt="Support"/>
   </a>
-  <a href="https://t.me/MGB_NOT_FREE">
+  <a href="https://@MGB_NOT_FREE_1">
     <img src="https://img.shields.io/badge/✦_ᴅᴇᴠᴇʟᴏᴘᴇʀ-MGB_NOT_FREE-3B0764?style=for-the-badge&logo=github&logoColor=white" alt="Developer"/>
   </a>
 </p>
@@ -42,48 +42,4 @@
 
 ## ✦ ꜱʏꜱᴛᴇᴍ ᴀʀᴄʜɪᴛᴇᴄᴛᴜʀᴇ
 
-```mermaid
-flowchart LR
-    A["🎵 Any Telegram Music Bot<br/>(mgb_client.py / HTTP)"] -->|"X-API-Key Header"| B["⚡ MGB FastAPI Server<br/>(api_server.py)"]
-    C["👑 Users & Resellers<br/>(Telegram)"] -->|"Commands & Buttons"| D["🤖 MGB API Manager Bot<br/>(manager_bot.py)"]
-    B -->|"Smart TTL Cache"| E["📺 YouTube Data API v3"]
-    B -->|"Authorized Stream"| F["☁️ Media CDN / Server"]
-    B <-->|"Atomic Quota & Keys"| G[("🍃 MongoDB Atlas")]
-    D <-->|"Auto Key Provisioning"| G
-
-    style A fill:#1E293B,stroke:#38BDF8,stroke-width:2px,color:#F8FAFC
-    style B fill:#3B0764,stroke:#EC4899,stroke-width:2px,color:#FFFFFF
-    style C fill:#1E293B,stroke:#A855F7,stroke-width:2px,color:#F8FAFC
-    style D fill:#0F172A,stroke:#38BDF8,stroke-width:2px,color:#F8FAFC
-    style E fill:#450A0A,stroke:#EF4444,stroke-width:2px,color:#FEE2E2
-    style F fill:#064E3B,stroke:#10B981,stroke-width:2px,color:#D1FAE5
-    style G fill:#14532D,stroke:#4ADE80,stroke-width:2px,color:#DCFCE7
-
-⚡ ᴄᴏʀᴇ ꜰᴇᴀᴛᴜʀᴇꜱ
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>🚀 ᴍᴜʟᴛɪ-ᴛᴇɴᴀɴᴛ ᴍᴜꜱɪᴄ ᴀᴘɪ</h3>
-<ul>
-<li>YouTube Data API v3 par fast song/video search.</li>
-<li>Track duration (<code>MM:SS</code> + seconds), views, aur HD thumbnails.</li>
-<li>Authorized media CDN stream payload (<code>audio</code> / <code>video</code>).</li>
-<li>Built-in <b>LRU + TTL Cache</b> jo YouTube daily quota bachata hai.</li>
-</ul>
-</td>
-<td width="50%" valign="top">
-<h3>🔑 ᴀᴜᴛᴏ ᴄʟɪᴇɴᴛ & ʀᴇꜱᴇʟʟᴇʀ ᴋᴇʏꜱ</h3>
-<ul>
-<li>Har user ko <code>/start</code> par instant <b>MASTER</b> key milti hai.</li>
-<li>Alag-alag clients/bots ke liye automatic separate <b>CLIENT</b> keys.</li>
-<li>Per-key daily request limit, validity expiry, aur <code>00:00 UTC</code> auto-reset.</li>
-<li>Instant <b>Revoke</b>, <b>Rotate</b>, aur Owner Admin controls.</li>
-</ul>
-</td>
-</tr>
-</table>
-🔌 ᴀᴘɪ ᴇɴᴅᴘᴏɪɴᴛꜱ (ᴠ1)
-Authentication: Har protected request mein X-API-Key: YOUR_KEY header ya ?api_key=YOUR_KEY query parameter bhejein.
-
-🔌 ᴀᴘɪ ᴇɴᴅᴘᴏɪɴᴛꜱ (ᴠ1)
-Authentication: Har protected request mein X-API-Key: YOUR_KEY header ya ?api_key=YOUR_KEY query parameter bhejein.
+<img width="640" height="640" alt="IMG_20261202_220034_329" src="https://github.com/user-attachments/assets/e61255ac-9fa1-41f7-a6a6-8543c3213ec1" />
