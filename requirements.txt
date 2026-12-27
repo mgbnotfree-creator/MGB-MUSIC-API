@@ -1,5 +1,5 @@
 # MGB MUSIC API — Python dependencies
-# Heroku / Railway compatible
+# Heroku / Railway / Render compatible
 
 aiohttp==3.13.3
 beautifulsoup4==4.14.3
@@ -12,13 +12,9 @@ uvicorn[standard]==0.41.0
 kurigram==2.2.25
 tgcrypto==1.2.5
 
-# MongoDB (replaces Redis)
+# MongoDB
 motor==3.6.0
 pymongo==4.9.2
 
-# yt-dlp — intentionally unpinned (YouTube breaks extractors every 1-2 weeks)
+# yt-dlp
 yt-dlp[default]
-
-# Pyrogram fork + YouTube search
-https://github.com/IamDvis/pyrogram/archive/dvis.zip
-git+https://github.com/IamDvis/DVIS-SEARCH
