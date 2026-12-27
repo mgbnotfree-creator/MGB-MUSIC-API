@@ -5,6 +5,9 @@ def setup_bot_commands(client):
     from pyrogram.types import BotCommand
     commands = [
         BotCommand("start", "🚀 Get your MGB MUSIC API token & links"),
+        BotCommand("search", "🔍 Search any song right in chat"),
+        BotCommand("trending", "🔥 Top trending music tracks"),
+        BotCommand("suggest", "✨ Get related song suggestions"),
         BotCommand("menu", "📋 Open main interactive menu"),
         BotCommand("api", "🌐 View all API endpoints & website"),
         BotCommand("status", "📊 Check your daily quota & usage"),
