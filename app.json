@@ -1,0 +1,124 @@
+{
+  "name": "MGB MUSIC API",
+  "description": "MGB MUSIC API \u2014 High-speed YouTube & Multi-Platform Audio/Video Stream API with Telegram Bot, HTML Website & MongoDB",
+  "repository": "https://github.com/mgbnotfree-creator/MGBMusic",
+  "logo": "https://i.imgur.com/rSoSLNM.jpeg",
+  "keywords": [
+    "python",
+    "fastapi",
+    "telegram",
+    "youtube",
+    "music-api",
+    "yt-dlp",
+    "mongodb",
+    "mgb"
+  ],
+  "stack": "heroku-24",
+  "env": {
+    "API_ID": {
+      "description": "Telegram API ID (from my.telegram.org)",
+      "required": true
+    },
+    "API_HASH": {
+      "description": "Telegram API Hash (from my.telegram.org)",
+      "required": true
+    },
+    "BOT_TOKEN": {
+      "description": "Primary Telegram Bot Token (from @BotFather)",
+      "required": true
+    },
+    "FETCH_BOT_TOKEN": {
+      "description": "2nd Bot Token used to upload songs to Telegram channel (optional)",
+      "required": false
+    },
+    "SONG_CHANNEL_ID": {
+      "description": "Telegram channel ID where songs are cached (e.g. -1001234567890)",
+      "required": false,
+      "value": "0"
+    },
+    "MONGO_URI": {
+      "description": "MongoDB connection URI (MongoDB Atlas recommended)",
+      "required": true
+    },
+    "MONGO_DB_NAME": {
+      "description": "MongoDB database name",
+      "required": false,
+      "value": "mgb_music_api"
+    },
+    "API_NAME": {
+      "description": "Display brand name for the API, Website & Bot",
+      "required": false,
+      "value": "MGB MUSIC API"
+    },
+    "OWNER_USERNAME": {
+      "description": "Owner Telegram username (without @)",
+      "required": false,
+      "value": "MGB_NOT_FREE_1"
+    },
+    "TG_GROUP": {
+      "description": "Support Telegram group username (without @)",
+      "required": false,
+      "value": "DEVIL_HOUSE_WELLCOM"
+    },
+    "TG_CHANNEL": {
+      "description": "Updates Telegram channel username (without @)",
+      "required": false,
+      "value": "mgb_coder_96"
+    },
+    "API_IMAGE": {
+      "description": "Banner / Logo image URL used on Website & Telegram Bot",
+      "required": false,
+      "value": "https://i.imgur.com/rSoSLNM.jpeg"
+    },
+    "ADMIN_IDS": {
+      "description": "Comma or space separated Telegram user IDs with admin access",
+      "required": false,
+      "value": ""
+    },
+    "BASE_URL": {
+      "description": "Public HTTPS URL of your deployed API (e.g. https://your-app.herokuapp.com)",
+      "required": false,
+      "value": ""
+    },
+    "DAILY_LIMIT": {
+      "description": "Daily request quota for standard users",
+      "required": false,
+      "value": "1000"
+    },
+    "ADMIN_LIMIT": {
+      "description": "Daily request quota for admin users",
+      "required": false,
+      "value": "10000"
+    },
+    "START_BOT": {
+      "description": "Set to true to enable the Telegram bot alongside the API",
+      "required": false,
+      "value": "true"
+    },
+    "ENABLE_BOT": {
+      "description": "Alias for START_BOT",
+      "required": false,
+      "value": "true"
+    },
+    "WEB_CONCURRENCY": {
+      "description": "Uvicorn worker count (keep 1 on free/basic dynos)",
+      "required": false,
+      "value": "1"
+    }
+  },
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/python"
+    }
+  ],
+  "addons": [],
+  "scripts": {
+    "postdeploy": "echo 'MGB MUSIC API deployed successfully'"
+  }
+}
